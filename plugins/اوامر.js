@@ -172,7 +172,7 @@ const handler = async (m, ctx) => {
     .setFooter('')
     .setContextInfo({ mentionedJid: [m.sender].filter(Boolean), isForwarded: false })
     .setImage(image);
-  if (style === 'floating') card.setFloating(true);
+  if (style === 'floating') card.setFloating(false);
   return card.addList(`⌗╏${stretch('الأوامر')}`, sectionRows()).send(m.chat, { quoted: m });
 };
 
