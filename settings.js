@@ -3,7 +3,7 @@ export const TELEGRAM = {
   forceSub: "https://t.me/Johhan_Nv",
   developerId: "9271975770",
   showDeveloper: true,
-  photo: https://pomf2.lain.la/f/suz0h2wn.jpg
+  photo: "https://pomf2.lain.la/f/suz0h2wn.jpg",
 };
 
 export const BOT_NAME_PLAIN = 'SAIF BOT';
